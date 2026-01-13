@@ -1,0 +1,28 @@
+name: Shopify Lighthouse CI
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lhci:
+    name: Lighthouse Audit
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v3
+    
+    - name: Run Lighthouse Tests
+      uses: shopify/lighthouse-ci-action@v1
+      with:
+        access_token: ${{ secrets.SHOP_ACCESS_TOKEN }}
+        store: ${{ secrets.SHOP_STORE }}
+        password: ${{ secrets.SHOP_PASSWORD }}
+        lhci_github_app_token: ${{ secrets.LHCI_GITHUB_APP_TOKEN }}
+        # Optional settings:
+        lhci_min_score_performance: 0.7    # Minimum performance score (70%)
+        lhci_min_score_accessibility: 0.9  # Minimum accessibility score (90%)
+        product_handle: "test-product"      # Specific product to test
+        collection_handle: "all"            # Specific collection to test

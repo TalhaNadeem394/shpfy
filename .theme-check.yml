@@ -1,4 +1,24 @@
-MatchingTranslations:
-  enabled: false
+# .theme-check.yml - Basic Starter Configuration
+extends: theme-check:recommended
+
+# Ignore common folders/files
+ignore:
+  - 'node_modules/**'      # Node.js modules
+  - 'vendor/**'           # Third-party vendor code
+  - '*.min.js'            # Minified JavaScript
+  - '*.min.css'           # Minified CSS
+  - 'dist/**'             # Build output folder (if you use one)
+  - 'build/**'            # Another common build folder
+
+# Customize specific checks
 TemplateLength:
-  enabled: false
+  enabled: true
+  severity: warning       # Make it warning instead of error
+  max_length: 700        # Increase from default 600
+
+MissingTemplate:
+  enabled: false         # Turn off this check (can be noisy)
+
+UnusedAssign:
+  enabled: true
+  severity: error        # Must fix unused variables

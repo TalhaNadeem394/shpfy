@@ -1,0 +1,234 @@
+{%- comment -%}
+  Vedic Video with Text Block
+  Fully Cleaned and Editor-Friendly Version
+{%- endcomment -%}
+
+{%- liquid
+  # Safely access metafields
+  assign vedic_video = product.metafields.vedic.vedio
+  assign vedic_text = product.metafields.vedic.vedio_text
+  assign top_text = product.metafields.vedic.top_text
+  assign step_text = product.metafields.vedic.step_text
+
+  # Initialize safe variables
+  assign video_value = ''
+  assign text_value = ''
+  assign top_text_value = ''
+  assign steps_value = ''
+  assign video_poster = ''
+
+  if vedic_video and vedic_video.value
+    assign video_value = vedic_video.value
+    
+    # Handle different media types
+    if vedic_video.type == 'file_reference'
+      # It's a media file from Shopify
+      if vedic_video.value.media_type == 'video' and vedic_video.value.preview_image
+        assign video_poster = vedic_video.value.preview_image | img_url: '800x'
+      endif
+    elsif vedic_video.type contains 'video' or vedic_video.type contains 'image'
+      # Handle other video/image types
+      if vedic_video.value contains 'youtube.com' or vedic_video.value contains 'youtu.be' or vedic_video.value contains 'vimeo.com'
+        # It's an external video URL - we can't get a poster directly
+      elsif vedic_video.value contains '.jpg' or vedic_video.value contains '.jpeg' or vedic_video.value contains '.png' or vedic_video.value contains '.gif' or vedic_video.value contains '.webp'
+        # It's a direct image URL - use it as poster
+        assign video_poster = vedic_video.value
+      endif
+    endif
+  endif
+
+  if vedic_text and vedic_text.value
+    assign text_value = vedic_text.value
+  endif
+
+  if top_text and top_text.value
+    assign top_text_value = top_text.value
+  endif
+
+  if step_text and step_text.value
+    assign steps_value = step_text.value
+  endif
+
+  # Ensure steps_value is an array for looping
+  if steps_value and steps_value contains ','
+    assign steps_value = steps_value | split: ','
+  endif
+
+  # Check if we should show the block
+  assign show_block = false
+  if video_value != blank or text_value != blank or top_text_value != blank or steps_value != blank
+    assign show_block = true
+  endif
+-%}
+
+{%- if show_block -%}
+<div class="vedic-block" style="margin:60px 0; padding:50px 0; background:#f9fafb;">
+  <div style="max-width:1200px; margin:0 auto; padding:0 20px; display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;">
+
+    <!-- LEFT COLUMN - VIDEO -->
+    <div style="border-radius:20px; overflow:hidden; box-shadow:0 25px 50px -12px rgba(0,0,0,0.25);">
+      <div style="position:relative; padding-top:56.25%; background:#1f2937;">
+
+        {%- if vedic_video.type == 'file_reference' and vedic_video.value.media_type == 'video' -%}
+          <video
+            controls
+            style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover;"
+            {% if video_poster != blank %}
+              poster="{{ video_poster | escape }}"
+            {% endif %}
+          >
+            {%- for source in vedic_video.value.sources -%}
+              <source src="{{ source.url | escape }}" type="{{ source.mime_type | escape }}">
+            {%- endfor -%}
+          </video>
+
+        {%- elsif vedic_video.type == 'file_reference' and vedic_video.value.media_type == 'external_video' -%}
+          <div style="position:absolute; top:0; left:0; width:100%; height:100%;">
+            {{ vedic_video.value | external_video_tag: class: 'external-video' }}
+          </div>
+
+        {%- elsif video_value contains 'youtube.com' or video_value contains 'youtu.be' -%}
+          {%- assign youtube_id = '' -%}
+          {%- if video_value contains 'v=' -%}
+            {%- assign youtube_id = video_value | split: 'v=' | last | split: '&' | first -%}
+          {%- elsif video_value contains 'youtu.be/' -%}
+            {%- assign youtube_id = video_value | split: 'youtu.be/' | last | split: '?' | first -%}
+          {%- endif -%}
+          
+          {%- if youtube_id != blank -%}
+            <iframe
+              src="https://www.youtube.com/embed/{{ youtube_id }}?rel=0&showinfo=0"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              style="position:absolute; top:0; left:0; width:100%; height:100%;"
+            ></iframe>
+          {%- endif -%}
+
+        {%- elsif video_value contains 'vimeo.com' -%}
+          {%- assign vimeo_id = '' -%}
+          {%- if video_value contains 'vimeo.com/' -%}
+            {%- assign vimeo_id = video_value | split: 'vimeo.com/' | last | split: '?' | first -%}
+          {%- endif -%}
+          
+          {%- if vimeo_id != blank -%}
+            <iframe
+              src="https://player.vimeo.com/video/{{ vimeo_id }}"
+              frameborder="0"
+              allow="autoplay; fullscreen; picture-in-picture"
+              allowfullscreen
+              style="position:absolute; top:0; left:0; width:100%; height:100%;"
+            ></iframe>
+          {%- endif -%}
+
+        {%- elsif video_poster != blank -%}
+          <img
+            src="{{ video_poster | escape }}"
+            alt="Vedic product video thumbnail"
+            loading="lazy"
+            width="800"
+            height="450"
+            style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover;"
+          >
+          
+        {%- else -%}
+          <div style="position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:white;">
+            <div style="text-align:center; padding:20px;">
+              <div style="font-size:48px; margin-bottom:20px;">▶️</div>
+              <p style="margin:0; font-size:18px; font-weight:500;">Add a video to vedic.vedio metafield</p>
+            </div>
+          </div>
+        {%- endif -%}
+
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN - TEXT CONTENT -->
+    <div style="padding:10px;">
+
+      <!-- TOP TEXT SECTION -->
+      {%- if top_text_value != blank -%}
+        <div style="margin-bottom:40px;">
+          {%- assign lines = top_text_value | strip | newline_to_br | split: '<br />' -%}
+          {%- for line in lines -%}
+            {%- assign trimmed = line | strip -%}
+            {%- if trimmed != '' -%}
+              {%- case forloop.index -%}
+                {%- when 1 -%}
+                  <h1 style="font-size:42px; font-weight:900; line-height:1.1; color:#111827; margin:0 0 15px 0;">{{ trimmed }}</h1>
+                {%- when 2 -%}
+                  <h2 style="font-size:32px; font-weight:700; line-height:1.2; color:#1f2937; margin:0 0 12px 0;">{{ trimmed }}</h2>
+                {%- when 3 -%}
+                  <h3 style="font-size:28px; font-weight:600; line-height:1.3; color:#374151; margin:0;">{{ trimmed }}</h3>
+              {%- endcase -%}
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+
+      <!-- MAIN HEADING -->
+      {%- if text_value != blank -%}
+        <div style="margin-bottom:40px; padding-bottom:30px; border-bottom:2px solid #e5e7eb;">
+          <div style="font-size:36px; font-weight:700; line-height:1.4; color:#111827;">
+            {{ text_value }}
+          </div>
+        </div>
+      {%- endif -%}
+
+      <!-- STEPS SECTION -->
+      {%- if steps_value != blank -%}
+        <div style="margin-top:20px;">
+          {%- for step in steps_value -%}
+            {%- assign step_clean = step | strip -%}
+            {%- if step_clean != '' -%}
+              <div style="margin-bottom:32px; padding-left:44px; position:relative;">
+
+                <!-- Step Number -->
+                <div style="position:absolute; left:0; top:0; width:32px; height:32px; background:#111827; color:white; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:16px;">
+                  {{ forloop.index }}
+                </div>
+
+                <!-- Step Title -->
+                <div style="font-size:20px; font-weight:700; color:#111827; margin-bottom:8px; letter-spacing:0.5px;">
+                  STEP {{ forloop.index }}
+                </div>
+
+                <!-- Step Description -->
+                <div style="font-size:16px; line-height:1.6; color:#4b5563;">
+                  {{ step_clean }}
+                </div>
+
+              </div>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+
+    </div>
+  </div>
+</div>
+
+<style>
+  @media (max-width: 1024px) {
+    .vedic-block > div { gap: 40px !important; }
+  }
+  @media (max-width: 768px) {
+    .vedic-block > div {
+      grid-template-columns: 1fr !important;
+      gap: 40px !important;
+    }
+    .vedic-block { padding: 40px 0 !important; margin: 40px 0 !important; }
+    h1 { font-size: 32px !important; }
+    h2 { font-size: 26px !important; }
+    h3 { font-size: 22px !important; }
+  }
+  @media (max-width: 480px) {
+    .vedic-block > div { padding: 0 15px !important; }
+    .vedic-block { padding: 30px 0 !important; }
+    h1 { font-size: 28px !important; }
+    h2 { font-size: 22px !important; }
+    h3 { font-size: 20px !important; }
+  }
+  video, iframe { border-radius: 20px; border: none; }
+</style>
+{%- endif -%}

@@ -1,216 +1,451 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
-      "type": "main-product",
+      "type": "product-information",
       "blocks": {
-        "vendor": {
-          "type": "text",
+        "media-gallery": {
+          "type": "_product-media-gallery",
+          "static": true,
           "settings": {
-            "text": "{{ product.vendor }}",
-            "text_style": "uppercase"
-          }
+            "media_presentation": "grid",
+            "media_columns": "two",
+            "image_gap": 4,
+            "large_first_image": false,
+            "icons_style": "none",
+            "slideshow_controls_style": "counter",
+            "slideshow_mobile_controls_style": "dots",
+            "thumbnail_position": "right",
+            "thumbnail_width": 44,
+            "aspect_ratio": "adapt",
+            "constrain_to_viewport": true,
+            "media_fit": "contain",
+            "media_radius": 0,
+            "extend_media": false,
+            "zoom": true,
+            "video_loop": false,
+            "hide_variants": true,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
         },
-        "title": {
-          "type": "title"
-        },
-        "caption": {
-          "type": "text",
+        "product-details": {
+          "type": "_product-details",
+          "static": true,
           "settings": {
-            "text": "{{ product.metafields.descriptors.subtitle.value }}",
-            "text_style": "subtitle"
-          }
-        },
-        "price": {
-          "type": "price"
-        },
-        "variant_picker": {
-          "type": "variant_picker",
-          "settings": {
-            "picker_type": "button"
-          }
-        },
-        "quantity_selector": {
-          "type": "quantity_selector"
-        },
-        "buy_buttons": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": true,
-            "show_gift_card_recipient": true
-          }
-        },
-        "description": {
-          "type": "description"
-        },
-        "collapsible-row-0": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Materials",
-            "icon": "leather",
-            "content": "",
-            "page": ""
-          }
-        },
-        "collapsible-row-1": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Shipping & Returns",
-            "icon": "truck",
-            "content": "",
-            "page": ""
-          }
-        },
-        "collapsible-row-2": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Dimensions",
-            "icon": "ruler",
-            "content": "",
-            "page": ""
-          }
-        },
-        "collapsible-row-3": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Care Instructions",
-            "icon": "heart",
-            "content": "",
-            "page": ""
-          }
-        },
-        "share": {
-          "type": "share",
-          "settings": {
-            "share_label": "Share"
-          }
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "details_position": "flex-start",
+            "gap": 28,
+            "sticky_details_desktop": true,
+            "inherit_color_scheme": true,
+            "color_scheme": "scheme-1",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 24,
+            "padding-block-end": 24,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "group_icgrde": {
+              "type": "group",
+              "name": "Header",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "text_xrnftG": {
+                  "type": "text",
+                  "name": "Product title",
+                  "settings": {
+                    "text": "<h1>{{ closest.product.title }}</h1>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h3",
+                    "font": "var(--font-primary--family)",
+                    "font_size": "",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "price_tVjtKg": {
+                  "type": "price",
+                  "settings": {
+                    "show_sale_price_first": true,
+                    "show_installments": false,
+                    "show_tax_info": false,
+                    "type_preset": "paragraph",
+                    "width": "100%",
+                    "alignment": "left",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "color": "var(--color-foreground)",
+                    "padding-block-start": 4,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_xrnftG",
+                "price_tVjtKg"
+              ]
+            },
+            "custom_liquid_XHiJVr": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "{% comment %} === COLOR SWATCHES BLOCK === {% endcomment %}\n\n{%- liquid\n  assign color_names = product.metafields.custom.color_names.value\n  assign color_codes = product.metafields.custom.color_codes.value\n  assign has_colors = false\n  \n  if color_names != blank and color_names.first != blank\n    assign has_colors = true\n  endif\n-%}\n\n{%- if has_colors -%}\n<div class=\"color-swatches-section\" style=\"margin: 25px 0;\">\n  <h3 style=\"margin-bottom: 15px; font-size: 16px; font-weight: 600; color: #374151;\">Available Colors</h3>\n  \n  <div class=\"color-swatches-container\" style=\"display: flex; flex-wrap: wrap; gap: 12px;\">\n    {%- for color_name in color_names -%}\n      {%- assign color_code = color_codes[forloop.index0] | default: '#cccccc' -%}\n      \n      <div class=\"color-swatch\" \n           data-color=\"{{ color_name | handleize }}\"\n           style=\"\n             cursor: pointer;\n             width: 48px;\n             height: 48px;\n             border-radius: 50%;\n             background-color: {{ color_code }};\n             border: 2px solid {% if color_code == '#FFFFFF' or color_code == '#ffffff' %}#e5e7eb{% else %}transparent{% endif %};\n             box-shadow: 0 2px 4px rgba(0,0,0,0.1);\n             position: relative;\n             transition: all 0.2s ease;\n           \"\n           onmouseover=\"this.style.transform='scale(1.1)'\"\n           onmouseout=\"this.style.transform='scale(1)'\"\n           onclick=\"selectColor('{{ color_name | handleize }}')\">\n           \n        {%- if color_code == '#FFFFFF' or color_code == '#ffffff' -%}\n          <div style=\"position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 42px; height: 42px; border-radius: 50%; border: 1px solid #e5e7eb;\"></div>\n        {%- endif %}\n        \n        <div class=\"color-tooltip\" \n             style=\"\n               position: absolute;\n               bottom: 100%;\n               left: 50%;\n               transform: translateX(-50%);\n               margin-bottom: 8px;\n               background: #374151;\n               color: white;\n               padding: 4px 8px;\n               border-radius: 4px;\n               font-size: 12px;\n               white-space: nowrap;\n               opacity: 0;\n               pointer-events: none;\n               transition: opacity 0.2s;\n             \">\n          {{ color_name }}\n        </div>\n      </div>\n      \n      <script>\n        const swatch = document.currentScript.previousElementSibling;\n        const tooltip = swatch.querySelector('.color-tooltip');\n        \n        swatch.addEventListener('mouseenter', () => {\n          tooltip.style.opacity = '1';\n        });\n        \n        swatch.addEventListener('mouseleave', () => {\n          tooltip.style.opacity = '0';\n        });\n      </script>\n    {%- endfor -%}\n  </div>\n  \n  <div class=\"color-names\" style=\"margin-top: 15px; display: flex; flex-wrap: wrap; gap: 8px;\">\n    {%- for color_name in color_names -%}\n      <span style=\"\n        background: #f3f4f6;\n        padding: 4px 12px;\n        border-radius: 20px;\n        font-size: 14px;\n        color: #4b5563;\n      \">{{ color_name }}</span>\n    {%- endfor -%}\n  </div>\n</div>\n\n<style>\n  .color-swatch:hover {\n    box-shadow: 0 4px 8px rgba(0,0,0,0.15);\n  }\n  \n  .color-swatch.selected {\n    border-color: #3b82f6 !important;\n    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);\n  }\n  \n  @media (max-width: 768px) {\n    .color-swatch {\n      width: 44px;\n      height: 44px;\n    }\n  }\n</style>\n\n<script>\n  function selectColor(colorHandle) {\n    // Remove selected class from all swatches\n    document.querySelectorAll('.color-swatch').forEach(swatch => {\n      swatch.classList.remove('selected');\n    });\n    \n    // Add selected class to clicked swatch\n    event.currentTarget.classList.add('selected');\n    \n    // Update variant selection (you may need to modify this based on your theme)\n    const variantSelect = document.querySelector('[name=\"id\"]');\n    if (variantSelect) {\n      // Find variant matching this color\n      const option = Array.from(variantSelect.options).find(opt => \n        opt.text.toLowerCase().includes(colorHandle)\n      );\n      if (option) {\n        variantSelect.value = option.value;\n        variantSelect.dispatchEvent(new Event('change'));\n      }\n    }\n  }\n</script>\n{%- endif -%}"
+              },
+              "blocks": {}
+            },
+            "custom_liquid_NJWNBR": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "{%- comment -%}\n  Part Numbers Display Block\n  Place this after your product header/title\n{%- endcomment -%}\n\n{%- assign mpn = product.metafields.part_numbers.mpn -%}\n{%- assign internal_pn = product.metafields.part_numbers.internal -%}\n{%- assign oem_pn = product.metafields.part_numbers.oem -%}\n{%- assign alternate_pns = product.metafields.part_numbers.alternate -%}\n\n{%- if mpn != blank or internal_pn != blank or oem_pn != blank or alternate_pns != blank -%}\n<div class=\"part-numbers-container\" style=\"margin: 20px 0; padding: 15px; background: #f8f9fa; border-radius: 8px; border: 1px solid #e1e5e9;\">\n  <h3 style=\"margin-top: 0; margin-bottom: 15px; font-size: 16px; color: #2d3748; font-weight: 600;\">Part Numbers</h3>\n  \n  <div style=\"display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px;\">\n    \n    {%- if mpn != blank -%}\n    <div class=\"part-number-item\">\n      <span style=\"display: block; font-size: 13px; color: #718096; margin-bottom: 4px;\">Manufacturer Part Number</span>\n      <strong style=\"font-size: 15px; color: #2d3748; font-family: monospace;\">{{ mpn }}</strong>\n    </div>\n    {%- endif -%}\n    \n    {%- if internal_pn != blank -%}\n    <div class=\"part-number-item\">\n      <span style=\"display: block; font-size: 13px; color: #718096; margin-bottom: 4px;\">Internal Part Number</span>\n      <strong style=\"font-size: 15px; color: #2d3748; font-family: monospace;\">{{ internal_pn }}</strong>\n    </div>\n    {%- endif -%}\n    \n    {%- if oem_pn != blank -%}\n    <div class=\"part-number-item\">\n      <span style=\"display: block; font-size: 13px; color: #718096; margin-bottom: 4px;\">OEM Part Number</span>\n      <strong style=\"font-size: 15px; color: #2d3748; font-family: monospace;\">{{ oem_pn }}</strong>\n    </div>\n    {%- endif -%}\n    \n  </div>\n  \n  {%- if alternate_pns != blank -%}\n  <div style=\"margin-top: 15px; padding-top: 15px; border-top: 1px solid #e1e5e9;\">\n    <span style=\"display: block; font-size: 13px; color: #718096; margin-bottom: 8px;\">Alternate / Cross-Reference Numbers</span>\n    <div style=\"display: flex; flex-wrap: wrap; gap: 8px;\">\n      {%- for alt in alternate_pns -%}\n      <span style=\"background: #fff; border: 1px solid #cbd5e0; padding: 6px 12px; border-radius: 4px; font-size: 14px; font-family: monospace;\">\n        {{ alt.value }}\n      </span>\n      {%- endfor -%}\n    </div>\n  </div>\n  {%- endif -%}\n  \n</div>\n{%- endif -%}"
+              },
+              "blocks": {}
+            },
+            "custom_liquid_iEYPTG": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "{% assign variant = product.selected_or_first_available_variant %}\n{% assign sizes = variant.metafields.custom.size.value %}\n\n{% if sizes %}\n<div style=\"margin: 30px 0;\">\n  <h3 style=\"font-size: 15px; font-weight: 600; margin-bottom: 15px; color: #333;\">\n    SIZE\n  </h3>\n  \n  <div style=\"display: flex; gap: 10px;\">\n    {% comment %} Hardcoded sizes for clean boxes {% endcomment %}\n    {% assign size_boxes = 'S,M,L,XL' | split: ',' %}\n    \n    {% for size in size_boxes %}\n      <div style=\"\n        width: 50px;\n        height: 50px;\n        border: 2px solid #000;\n        background: white;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        font-weight: 700;\n        font-size: 15px;\n        cursor: pointer;\n        transition: all 0.2s ease;\n      \"\n      onmouseover=\"this.style.background='#000'; this.style.color='white';\"\n      onmouseout=\"this.style.background='white'; this.style.color='#000';\"\n      onclick=\"this.style.background='#000'; this.style.color='white';\">\n        {{ size }}\n      </div>\n    {% endfor %}\n  </div>\n  \n  <p style=\"margin-top: 10px; font-size: 12px; color: #666;\">\n    Click to select size\n  </p>\n</div>\n{% endif %}"
+              },
+              "blocks": {}
+            },
+            "divider_VJhene": {
+              "type": "_divider",
+              "name": "t:names.divider",
+              "settings": {
+                "thickness": 1,
+                "corner_radius": "square",
+                "width_percent": 100,
+                "padding-block-start": 0,
+                "padding-block-end": 0
+              },
+              "blocks": {}
+            },
+            "buy_buttons_eYQEYi": {
+              "type": "buy-buttons",
+              "settings": {
+                "stacking": true,
+                "show_pickup_availability": false,
+                "gift_card_form": true,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "quantity": {
+                  "type": "quantity",
+                  "static": true,
+                  "settings": {},
+                  "blocks": {}
+                },
+                "add-to-cart": {
+                  "type": "add-to-cart",
+                  "static": true,
+                  "settings": {
+                    "style_class": "button"
+                  },
+                  "blocks": {}
+                },
+                "accelerated-checkout": {
+                  "type": "accelerated-checkout",
+                  "static": true,
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": []
+            },
+            "text_aEtTtq": {
+              "type": "text",
+              "name": "Product description",
+              "settings": {
+                "text": "{{ closest.product.description }}",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-primary--family)",
+                "font_size": "",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "group_icgrde",
+            "custom_liquid_XHiJVr",
+            "custom_liquid_NJWNBR",
+            "custom_liquid_iEYPTG",
+            "divider_VJhene",
+            "buy_buttons_eYQEYi",
+            "text_aEtTtq"
+          ]
         }
       },
-      "block_order": [
-        "vendor",
-        "title",
-        "caption",
-        "price",
-        "variant_picker",
-        "quantity_selector",
-        "buy_buttons",
-        "description",
-        "collapsible-row-0",
-        "collapsible-row-1",
-        "collapsible-row-2",
-        "collapsible-row-3",
-        "share"
-      ],
       "settings": {
-        "enable_sticky_info": true,
-        "gallery_layout": "stacked",
-        "media_size": "large",
-        "constrain_to_viewport": true,
-        "mobile_thumbnails": "hide",
-        "hide_variants": true,
-        "enable_video_looping": false,
-        "padding_top": 36,
-        "padding_bottom": 12
+        "content_width": "content-center-aligned",
+        "desktop_media_position": "left",
+        "equal_columns": false,
+        "limit_details_width": false,
+        "gap": 48,
+        "color_scheme": "",
+        "padding-block-start": 0,
+        "padding-block-end": 0
       }
     },
-    "image-with-text": {
-      "type": "image-with-text",
+    "product_recommendations_qggXJq": {
+      "type": "product-recommendations",
       "blocks": {
-        "image-with-text-0": {
-          "type": "heading",
-          "settings": {
-            "heading": "Image with text",
-            "heading_size": "h1"
-          }
-        },
-        "image-with-text-1": {
+        "text_cbcgyb": {
           "type": "text",
+          "name": "t:names.header",
           "settings": {
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "text_style": "body"
-          }
-        }
-      },
-      "block_order": [
-        "image-with-text-0",
-        "image-with-text-1"
-      ],
-      "settings": {
-        "height": "small",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "desktop_content_position": "top",
-        "desktop_content_alignment": "left",
-        "content_layout": "no-overlap",
-        "color_scheme": "scheme-2",
-        "mobile_content_alignment": "left",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "multicolumn": {
-      "type": "multicolumn",
-      "blocks": {
-        "column-0": {
-          "type": "column",
-          "settings": {
-            "title": "Free Shipping",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "link_label": "",
-            "link": ""
-          }
+            "text": "<h3>You may also like </h3>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h4",
+            "font": "var(--font-primary--family)",
+            "font_size": "",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
         },
-        "column-1": {
-          "type": "column",
+        "static-product-card": {
+          "type": "_product-card",
+          "name": "t:names.product_card",
+          "static": true,
           "settings": {
-            "title": "Hassle-Free Exchanges",
-            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
-            "link_label": "",
-            "link": ""
-          }
+            "product_card_gap": 8,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 8,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "product_card_gallery_DNizbJ": {
+              "type": "_product-card-gallery",
+              "name": "t:names.product_card_media",
+              "settings": {
+                "image_ratio": "adapt",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "product_title_M7MJkb": {
+              "type": "product-title",
+              "name": "t:names.product_title",
+              "settings": {
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 4,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "price_gLWgA6": {
+              "type": "price",
+              "settings": {
+                "show_sale_price_first": true,
+                "show_installments": false,
+                "show_tax_info": false,
+                "type_preset": "h6",
+                "width": "100%",
+                "alignment": "left",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "color": "var(--color-foreground)",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "custom_liquid_e9kBe9": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "{%- comment -%}\n  Vedic Video with Text Block\n  Add this after product header\n{%- endcomment -%}\n\n{%- liquid\n  assign vedic_video = product.metafields.vedic.vedio.value\n  assign vedic_text = product.metafields.vedic.vedio_text\n  assign top_text = product.metafields.vedic.top_text\n  assign step_text = product.metafields.vedic.step_text.value\n-%}\n\n<style>\n  .vedic-section {\n    margin: 60px 0;\n    padding: 40px 0;\n    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);\n  }\n  \n  .vedic-wrapper {\n    max-width: 1200px;\n    margin: 0 auto;\n    padding: 0 20px;\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 60px;\n    align-items: center;\n  }\n  \n  @media (max-width: 768px) {\n    .vedic-wrapper {\n      grid-template-columns: 1fr;\n      gap: 40px;\n    }\n  }\n  \n  .video-box {\n    border-radius: 20px;\n    overflow: hidden;\n    box-shadow: 0 20px 40px rgba(0,0,0,0.1);\n    position: relative;\n  }\n  \n  .video-box video,\n  .video-box iframe {\n    width: 100%;\n    height: auto;\n    display: block;\n    border-radius: 20px;\n  }\n  \n  .play-overlay {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    background: rgba(0,0,0,0.1);\n    cursor: pointer;\n  }\n  \n  .play-button {\n    width: 80px;\n    height: 80px;\n    background: rgba(255,255,255,0.9);\n    border-radius: 50%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    transition: transform 0.3s;\n  }\n  \n  .play-button:hover {\n    transform: scale(1.1);\n    background: white;\n  }\n  \n  .play-button svg {\n    width: 30px;\n    height: 30px;\n    margin-left: 5px;\n  }\n  \n  .text-content {\n    padding: 20px;\n  }\n  \n  .top-text-block {\n    margin-bottom: 40px;\n  }\n  \n  .top-text-block h2 {\n    font-size: 42px;\n    font-weight: 900;\n    line-height: 1.1;\n    margin: 0 0 10px 0;\n    color: #000;\n  }\n  \n  .top-text-block h3 {\n    font-size: 28px;\n    font-weight: 700;\n    line-height: 1.2;\n    margin: 0 0 8px 0;\n    color: #333;\n  }\n  \n  .top-text-block h4 {\n    font-size: 24px;\n    font-weight: 600;\n    line-height: 1.3;\n    margin: 0;\n    color: #666;\n  }\n  \n  .main-heading {\n    font-size: 36px;\n    font-weight: 700;\n    line-height: 1.2;\n    margin-bottom: 40px;\n    color: #000;\n  }\n  \n  .steps-list {\n    margin-top: 40px;\n  }\n  \n  .step {\n    margin-bottom: 35px;\n    padding-left: 40px;\n    position: relative;\n  }\n  \n  .step:last-child {\n    margin-bottom: 0;\n  }\n  \n  .step-number {\n    position: absolute;\n    left: 0;\n    top: 0;\n    width: 30px;\n    height: 30px;\n    background: #000;\n    color: white;\n    border-radius: 50%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    font-weight: 700;\n    font-size: 16px;\n  }\n  \n  .step-title {\n    font-size: 22px;\n    font-weight: 700;\n    margin-bottom: 10px;\n    color: #000;\n  }\n  \n  .step-desc {\n    font-size: 16px;\n    line-height: 1.6;\n    color: #444;\n  }\n  \n  @media (max-width: 768px) {\n    .top-text-block h2 { font-size: 32px; }\n    .top-text-block h3 { font-size: 24px; }\n    .top-text-block h4 { font-size: 20px; }\n    .main-heading { font-size: 28px; }\n    .step-title { font-size: 18px; }\n    .step-desc { font-size: 14px; }\n    .play-button { width: 60px; height: 60px; }\n    .play-button svg { width: 20px; height: 20px; }\n  }\n</style>\n\n{%- if vedic_video or vedic_text != blank or top_text != blank or step_text != blank -%}\n<section class=\"vedic-section\">\n  <div class=\"vedic-wrapper\">\n    \n    <!-- Video Column -->\n    <div class=\"video-column\">\n      {%- if vedic_video -%}\n      <div class=\"video-box\">\n        {%- if vedic_video.media_type == 'video' -%}\n          {{ vedic_video | video_tag: autoplay: false, loop: true, muted: false, controls: true }}\n        {%- elsif vedic_video.media_type == 'external_video' -%}\n          {{ vedic_video | external_video_tag }}\n        {%- else -%}\n          <img src=\"{{ vedic_video | img_url: '800x' }}\" alt=\"\" style=\"width:100%; border-radius:20px;\">\n        {%- endif %}\n        \n        <div class=\"play-overlay\" onclick=\"togglePlay(this)\">\n          <div class=\"play-button\">\n            <svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n              <path d=\"M8 5V19L19 12L8 5Z\" fill=\"#000000\"/>\n            </svg>\n          </div>\n        </div>\n      </div>\n      {%- endif -%}\n    </div>\n    \n    <!-- Text Column -->\n    <div class=\"text-content\">\n      \n      <!-- Top Text (Swamp-Proof, Odor-Free, Chafe-Free) -->\n      {%- if top_text != blank -%}\n      <div class=\"top-text-block\">\n        {%- assign lines = top_text.value | strip | newline_to_br | split: '<br />' -%}\n        {%- for line in lines -%}\n          {%- assign trimmed_line = line | strip -%}\n          {%- if trimmed_line != '' -%}\n            {%- if forloop.index == 1 -%}\n              <h2>{{ trimmed_line }}</h2>\n            {%- elsif forloop.index == 2 -%}\n              <h3>{{ trimmed_line }}</h3>\n            {%- elsif forloop.index == 3 -%}\n              <h4>{{ trimmed_line }}</h4>\n            {%- endif -%}\n          {%- endif -%}\n        {%- endfor -%}\n      </div>\n      {%- endif -%}\n      \n      <!-- Main Heading -->\n      {%- if vedic_text != blank -%}\n      <div class=\"main-heading\">\n        {{ vedic_text.value }}\n      </div>\n      {%- endif -%}\n      \n      <!-- Steps -->\n      {%- if step_text != blank -%}\n      <div class=\"steps-list\">\n        {%- for step in step_text -%}\n          {%- if step != blank -%}\n          <div class=\"step\">\n            <div class=\"step-number\">{{ forloop.index }}</div>\n            <div class=\"step-title\">STEP {{ forloop.index }}</div>\n            <div class=\"step-desc\">{{ step }}</div>\n          </div>\n          {%- endif -%}\n        {%- endfor -%}\n      </div>\n      {%- endif -%}\n      \n    </div>\n    \n  </div>\n</section>\n\n<script>\n  function togglePlay(overlay) {\n    const videoBox = overlay.closest('.video-box');\n    const video = videoBox.querySelector('video, iframe');\n    \n    if (video.tagName === 'VIDEO') {\n      if (video.paused) {\n        video.play();\n        overlay.style.opacity = '0';\n        overlay.style.pointerEvents = 'none';\n      } else {\n        video.pause();\n      }\n    } else if (video.tagName === 'IFRAME') {\n      // For external videos\n      video.requestFullscreen();\n    }\n  }\n  \n  // Auto-hide play button when video plays\n  document.addEventListener('DOMContentLoaded', function() {\n    const videos = document.querySelectorAll('.video-box video');\n    const overlays = document.querySelectorAll('.play-overlay');\n    \n    videos.forEach((video, index) => {\n      video.addEventListener('play', function() {\n        overlays[index].style.opacity = '0';\n        overlays[index].style.pointerEvents = 'none';\n      });\n      \n      video.addEventListener('pause', function() {\n        overlays[index].style.opacity = '1';\n        overlays[index].style.pointerEvents = 'auto';\n      });\n    });\n  });\n</script>\n{%- endif -%}"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "product_card_gallery_DNizbJ",
+            "product_title_M7MJkb",
+            "price_gLWgA6",
+            "custom_liquid_e9kBe9"
+          ]
         }
       },
       "block_order": [
-        "column-0",
-        "column-1"
+        "text_cbcgyb"
       ],
+      "name": "t:names.product_recommendations",
       "settings": {
-        "title": "",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "columns_desktop": 2,
-        "column_alignment": "left",
-        "background_style": "none",
-        "button_label": "",
-        "button_link": "",
-        "swipe_on_mobile": false,
+        "product": "{{ closest.product }}",
+        "recommendation_type": "related",
+        "layout_type": "grid",
+        "carousel_on_mobile": false,
+        "max_products": 4,
+        "columns": 4,
+        "mobile_columns": "2",
+        "columns_gap": 12,
+        "rows_gap": 24,
+        "icons_style": "arrow",
+        "icons_shape": "none",
+        "section_width": "page-width",
+        "gap": 28,
         "color_scheme": "scheme-1",
-        "columns_mobile": "1",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding-block-start": 48,
+        "padding-block-end": 48
       }
     },
-    "related-products": {
-      "type": "related-products",
+    "custom_liquid_9zMXVk": {
+      "type": "custom-liquid",
+      "name": "t:names.custom_liquid",
       "settings": {
-        "heading": "You may also like",
-        "heading_size": "h2",
-        "columns_desktop": 4,
-        "color_scheme": "scheme-1",
-        "image_ratio": "square",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "columns_mobile": "2",
-        "padding_top": 36,
-        "padding_bottom": 28
+        "custom_liquid": "<style>\n.main-video-section {\n  max-width: 1200px;\n  margin: 0 auto;\n  padding: 60px 20px;\n}\n\n.video-text-row {\n  display: flex;\n  gap: 40px;\n  margin-bottom: 0px;\n  align-items: flex-start;\n}\n\n.video-text-row.reverse {\n  flex-direction: row-reverse;\n}\n\n.video-col,\n.text-col {\n  flex: 1;\n  min-width: 300px;\n}\n\n/* VIDEO */\n.video-container {\n  position: relative;\n  border-radius: 16px;\n  overflow: hidden;\n  background: #000;\n}\n\n.video-player {\n  width: 100%;\n  display: block;\n  border-radius: 16px;\n}\n\n/* FEATURES OVER VIDEO */\n.video-overlay-features {\n  position: relative;\n  top: 0px;\n  left: 20px;\n  z-index: 2;\n}\n\n.features-box {\n  background: rgba(0,0,0,0.7);\n  backdrop-filter: blur(10px);\n  padding: 16px 20px;\n  border-radius: 12px;\n  color: #fff;\n}\n\n.features-box p {\n  margin: 0 0 8px;\n  font-weight: 700;\n}\n\n/* VIDEO TEXT */\n.video-overlay-text {\n  position: absolute;\n  top: 20px;\n  left: 20px;\n  right: 20px;\n  padding: 18px 22px;\n \n  backdrop-filter: blur(8px);\n  border-radius: 12px;\n  color: #fff;\n  z-index: 3;\n}\n\n\n/* TEXT SIDE */\n.section-title {\n  font-size: 32px;\n  font-weight: 800;\n  margin-bottom: 30px;\n}\n\n.steps-container {\n  display: flex;\n  flex-direction: column;\n  gap: 25px;\n}\n\n.step-item {\n  background: #f8f8f8;\n  padding: 24px;\n  border-radius: 12px;\n}\n\n.step-badge {\n  display: inline-block;\n  background: #111;\n  color: #fff;\n  padding: 6px 14px;\n  border-radius: 20px;\n  font-size: 13px;\n  font-weight: 700;\n  margin-bottom: 12px;\n}\n\n.step-title {\n  font-size: 20px;\n  font-weight: 700;\n  margin-bottom: 10px;\n}\n\n.step-description {\n  font-size: 16px;\n  color: #444;\n  line-height: 1.6;\n}\n\n/* MOBILE */\n@media (max-width: 768px) {\n  .video-text-row,\n  .video-text-row.reverse {\n    flex-direction: column;\n  }\n}\n</style>\n\n{% assign items = product.metafields.custom.main_vedio_section.value %}\n\n{% if items != blank %}\n<div class=\"main-video-section\">\n\n  {% for item in items %}\n    {% assign reverse = forloop.index0 | modulo: 2 %}\n\n    <div class=\"video-text-row{% if reverse == 1 %} reverse{% endif %}\">\n\n      <!-- VIDEO -->\n      <div class=\"video-col\">\n        <div class=\"video-container\">\n\n          {% if item.vedio %}\n            <video class=\"video-player\" controls playsinline muted loop>\n              <source src=\"{{ item.vedio | file_url }}\" type=\"video/mp4\">\n            </video>\n          {% endif %}\n\n          {% if item.features_text %}\n            <div class=\"video-overlay-features\">\n              <div class=\"features-box\">\n                {{ item.features_text | metafield_tag }}\n              </div>\n            </div>\n          {% endif %}\n\n          {% if item.vedio_text %}\n            <div class=\"video-overlay-text\">\n              {{ item.vedio_text | metafield_tag }}\n            </div>\n          {% endif %}\n\n        </div>\n      </div>\n\n      <!-- TEXT -->\n      <div class=\"text-col\">\n        <h2 class=\"section-title\">\n          Become An Assence Man In 3 Easy Steps.\n        </h2>\n\n        <div class=\"steps-container\">\n\n          {% if item.title or item.description %}\n          <div class=\"step-item\">\n            <div class=\"step-badge\">STEP 1</div>\n            {% if item.title %}\n              <div class=\"step-title\">{{ item.title | metafield_tag }}</div>\n            {% endif %}\n            {% if item.description %}\n              <div class=\"step-description\">{{ item.description | metafield_tag }}</div>\n            {% endif %}\n          </div>\n          {% endif %}\n\n          {% if item.title1 or item.description1 %}\n          <div class=\"step-item\">\n            <div class=\"step-badge\">STEP 2</div>\n            {% if item.title1 %}\n              <div class=\"step-title\">{{ item.title1 | metafield_tag }}</div>\n            {% endif %}\n            {% if item.description1 %}\n              <div class=\"step-description\">{{ item.description1 | metafield_tag }}</div>\n            {% endif %}\n          </div>\n          {% endif %}\n\n          {% if item.title2 or item.description2 %}\n          <div class=\"step-item\">\n            <div class=\"step-badge\">STEP 3</div>\n            {% if item.title2 %}\n              <div class=\"step-title\">{{ item.title2 | metafield_tag }}</div>\n            {% endif %}\n            {% if item.description2 %}\n              <div class=\"step-description\">{{ item.description2 | metafield_tag }}</div>\n            {% endif %}\n          </div>\n          {% endif %}\n\n        </div>\n      </div>\n\n    </div>\n  {% endfor %}\n\n</div>\n{% endif %}",
+        "color_scheme": "",
+        "section_width": "page-width",
+        "padding-block-start": 0,
+        "padding-block-end": 0
       }
     }
   },
   "order": [
     "main",
-    "image-with-text",
-    "multicolumn",
-    "related-products"
+    "product_recommendations_qggXJq",
+    "custom_liquid_9zMXVk"
   ]
 }
