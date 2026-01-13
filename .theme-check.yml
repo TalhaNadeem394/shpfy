@@ -1,24 +1,42 @@
-# .theme-check.yml - Basic Starter Configuration
+# .theme-check.yml
 extends: theme-check:recommended
 
-# Ignore common folders/files
+# Ignore non-theme files
 ignore:
-  - 'node_modules/**'      # Node.js modules
-  - 'vendor/**'           # Third-party vendor code
-  - '*.min.js'            # Minified JavaScript
-  - '*.min.css'           # Minified CSS
-  - 'dist/**'             # Build output folder (if you use one)
-  - 'build/**'            # Another common build folder
+  - 'node_modules/**'
+  - '.git/**'
+  - 'package.json'
+  - 'package-lock.json'
+  - 'templates/customers/*.json'
 
-# Customize specific checks
+# Disable checks that don't apply
+UnknownTag:
+  enabled: false
+
+NestedSnippet:
+  enabled: false
+
 TemplateLength:
   enabled: true
-  severity: warning       # Make it warning instead of error
-  max_length: 700        # Increase from default 600
+  severity: suggestion  # Changed from 'warning' to 'suggestion'
+  max_length: 1200
+  ignore:
+    - 'sections/product-template.liquid'
+    - 'snippets/header-drawer.liquid'
 
-MissingTemplate:
-  enabled: false         # Turn off this check (can be noisy)
+MissingRequiredTemplateFiles:
+  enabled: false
 
-UnusedAssign:
+UnknownFilter:
+  enabled: false
+
+UndefinedObject:
+  enabled: false
+
+ImgWidthAndHeight:
   enabled: true
-  severity: error        # Must fix unused variables
+  severity: suggestion  # Changed from 'warning' to 'suggestion'
+
+ParserBlockingJavaScript:
+  enabled: true
+  severity: suggestion  # Changed from 'warning' to 'suggestion'

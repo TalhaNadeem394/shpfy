@@ -13,7 +13,7 @@
       }
     </script>
     {% # theme-check-disable ParserBlockingScript %}
-    <script src="{{ 'critical.js' | asset_url }}"></script>
+<script src="{{ 'critical.js' | asset_url }}" defer></script>
     {% # theme-check-enable ParserBlockingScript %}
     <script
       src="{{ 'qr-code-image.js' | asset_url }}"
